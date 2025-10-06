@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var kendaraan = [
+            {
+                merk : "Honda",
+                model : "Civic",
+                tahun : "2021",
+                introduce : function(){
+                    console.log(`${this.merk} ${this.model} ${this.tahun}`)
+                }
+              },
+              {
+                merk : "Toyota",
+                model : "Avanza",
+                tahun : "2019",
+                introduce : function(){
+                    console.log(`${this.merk} ${this.model} ${this.tahun}`)
+                }
+              },
+              {
+                merk : "Yamaha",
+                model : "NMax",
+                tahun : "2022",
+                introduce : function(){
+                    console.log(`${this.merk} ${this.model} ${this.tahun}`)
+                }
+              },
+              {
+                merk : "Suzuki",
+                model : "Ertiga",
+                tahun : "2020",
+                introduce : function(){
+                    console.log(`${this.merk} ${this.model} ${this.tahun}`)
+                }
+              },
+              {
+                merk : "Mitsubishi",
+                model : "Pajero",
+                tahun : "2018",
+                introduce : function(){
+                    console.log(`${this.merk} ${this.model} ${this.tahun}`)
+                }
+              },
+              ] 
+              
+            .forEach(function(mobil){
+                console.log(`${mobil.merk} ${mobil.model} ${mobil.tahun}`)
+            });
+    </script>
+</body>
+</html>kendaraan

@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "color": "^5.0.0",
+    "colors": "^1.4.0",
+    "cowsay": "^1.6.0",
+    "express": "^5.1.0",
+    "figlet": "^1.8.2"
+  }
+}

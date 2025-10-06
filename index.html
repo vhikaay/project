@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Score Counter</title>
+  <link rel="stylesheet" href="stylee.css">
+</head>
+<body>
+  <div class="card">
+    <div class="header">
+      <h2>Score Counter</h2>
+    </div>
+    <div class="image">
+     <img class="image-header" src="https://mir-s3-cdn-cf.behance.net/projects/404/8240c8133655671.Y3JvcCwxMTAzLDg2MiwxNDcsMA.png" alt="">
+    </div>
+    <div class="display">
+      <div>
+        <h3>TEAM A</h3>
+        <h4 id="p1display">0</h4>
+      </div>
+      <div>
+        <h3>TEAM B</h3>
+        <h4 id="p2display">0</h4>
+      </div>
+    </div>
+
+    <div class="container-button">
+      <button id="addscore1" onclick="tambahscoreP1()">+ P1</button>
+      <button id="addscore2" onclick="tambahscoreP2()">+ P2</button>
+      <button id="reset" onclick="reset()">Reset</button>
+    </div>
+  </div>
+
+  <script>
+     let maximalScore = 3;
+
+ function tambahscoreP1(){
+  const player1Display = document.getElementById("p1display");
+  const player2Display = document.getElementById("p2display");
+  
+  let angkaP1terakhir = player1Display.textContent;
+
+  let totalScore = Number(angkaP1terakhir) + 1;
+  player1Display.textContent = totalScore;
+
+  if(totalScore== maximalScore){
+    player1Display.style.color ="green";
+    player2Display.style.color = "red";
+  }
+ }
+
+ function tambahscoreP2(){
+  const player1Display = document.getElementById("p1display");
+  const player2Display = document.getElementById("p2display");
+
+  let angkaP2terakhir = player2Display.textContent
+
+  let totalScore = Number(angkaP2terakhir) + 1;
+  player2Display.textContent = totalScore;
+
+if (totalScore == maximalScore){
+  player1Display.style.color = "red";
+  player2Display.style.color = "green";
+}
+ }
+
+ function reset(){
+  p1display.textContent = 0;
+  p2display.textContent = 0;
+  p1display.style.color = "black";
+  p2display.style.color = "black";
+
+ }
+  </script>
+</body>
+</html>
